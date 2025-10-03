@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas de Multiplicar</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>Tablas de Multiplicar</h1>
+    <div class="tablero">
+        <label class="intro" for="num">Introduce un número: </label>
+        <input type="number" id="num" min="1" max="100" step="1">
+        <button class="botonazo" onclick="multi()">Ver Tabla</button>
+        <div id="resultado"></div>
+        <button class="botonazo limpiar" onclick="limpiar()">Limpiar</button>
+    </div>
+
+
+    <script src="js/index.js"></script>
+</body>
+</html>
